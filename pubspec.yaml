@@ -1,0 +1,33 @@
+name: sadaqo_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # Updated to a more standard range for Flutter 3.x
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # Core Features
+  local_auth: ^2.3.0
+  url_launcher: ^6.3.0
+  geolocator: ^13.0.0
+
+  # Data & Storage
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # Fixed version (6.0.0 does not exist yet)
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
